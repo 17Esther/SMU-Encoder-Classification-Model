@@ -19,3 +19,7 @@ Processed_Train/
 Processed_Test/
 SMU_Encoder_Model/Processed_Train/
 SMU_Encoder_Model/Processed_Test/
+Dataset/test_Dataset/
+Dataset/train_Dataset/
+SMU_Encoder_Model/Processed_Test/
+SMU_Encoder_Model/Processed_Train/
