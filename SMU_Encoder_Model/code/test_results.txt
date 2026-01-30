@@ -1,0 +1,3 @@
+Full Modalities Evaluation - Accuracy: 0.5831, Precision: 0.4674, Recall: 0.5831, F1 Score: 0.5114
+Missing EUS Evaluation - Accuracy: 0.6648, Precision: 0.5336, Recall: 0.6648, F1 Score: 0.5879
+Missing ING Evaluation - Accuracy: 0.3437, Precision: 0.2091, Recall: 0.3437, F1 Score: 0.2475
