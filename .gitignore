@@ -23,3 +23,10 @@ Dataset/test_Dataset/
 Dataset/train_Dataset/
 SMU_Encoder_Model/Processed_Test/
 SMU_Encoder_Model/Processed_Train/
+
+# model weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+
